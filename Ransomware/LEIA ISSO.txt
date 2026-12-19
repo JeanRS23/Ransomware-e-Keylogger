@@ -1,0 +1,3 @@
+Seus arquivos foram criptografados.
+Envie 1 BTC para o endereço x para descriptografá-los.
+Depois disso enviaremos a chave para recuperar seus arquivos
